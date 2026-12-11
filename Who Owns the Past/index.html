@@ -1,0 +1,865 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Who Owns the Past? An interactive exhibition about the Benin Bronzes."
+  >
+
+  <title>Who Owns the Past? | Discover</title>
+
+  <!-- MAIN STYLES -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- MUSEUM NOIR DESIGN -->
+  <link rel="stylesheet" href="css/museum-noir.css">
+
+  <!-- ORIGIN INTERACTIVE EXHIBITION -->
+  <link rel="stylesheet" href="css/origin-exhibition.css">
+
+  <!-- JAVASCRIPT -->
+  <script src="js/main.js" defer></script>
+  <script src="js/origin-exhibition.js" defer></script>
+
+</head>
+
+
+<body class="museum-noir">
+
+
+  <!-- ======================================
+       HEADER
+  ======================================= -->
+
+  <header class="site-header">
+
+    <div class="header-inner container">
+
+      <a href="index.html" class="brand">
+        WHO OWNS<br>
+        THE PAST?
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+
+        <a href="index.html" class="active" aria-current="page">
+          01 / DISCOVER
+        </a>
+
+        <a href="trace.html">
+          02 / TRACE
+        </a>
+
+        <a href="reflect.html">
+          03 / RETURN
+        </a>
+
+      </nav>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false">
+
+        ☰
+
+      </button>
+
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+
+      <a href="index.html">
+        01 / DISCOVER
+      </a>
+
+      <a href="trace.html">
+        02 / TRACE
+      </a>
+
+      <a href="reflect.html">03 / RETURN</a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+
+<!-- ====================================
+     HERO SECTION
+===================================== -->
+
+<section class="hero">
+
+  <div class="container hero-layout">
+
+    <!-- ==================================
+         LEFT / EXHIBITION INTRODUCTION
+    =================================== -->
+
+    <div class="hero-content reveal">
+
+      <!-- EXHIBITION TOPIC -->
+
+      <p class="eyebrow hero-exhibition-label">
+        AN INTERACTIVE EXHIBITION ON THE
+        <strong>BENIN BRONZES</strong>
+      </p>
+
+      <!-- MAIN TITLE -->
+
+      <h1 class="hero-title">
+        WHO OWNS<br>
+        <em>THE PAST?</em>
+      </h1>
+
+      <!-- MAIN QUESTION -->
+
+      <p class="hero-question">
+        Objects can travel.<br>
+        Can belonging?
+      </p>
+
+      <!-- INTRODUCTION -->
+
+      <p class="hero-description">
+        The Benin Bronzes are royal artworks
+        from the Kingdom of Benin in present-day Nigeria.
+        Many were looted by British forces in 1897
+        and dispersed into museum collections worldwide.
+      </p>
+
+      <!-- CALL TO ACTION -->
+
+      <a href="#story" class="primary-button">
+        BEGIN THE STORY
+        <span aria-hidden="true">↗</span>
+      </a>
+
+    </div>
+
+
+    <!-- ==================================
+         RIGHT / MUSEUM DISPLAY
+    =================================== -->
+
+    <div class="hero-visual reveal">
+
+      <!-- MUSEUM EXHIBITION SCENE -->
+
+      <div class="museum-scene">
+
+        <div class="spotlight"></div>
+
+        <div class="display-stage">
+
+          <!-- Pedestal retained for structure.
+               Hidden visually through CSS. -->
+
+          <div class="pedestal"></div>
+
+          <!-- GLASS DISPLAY CASE -->
+
+          <div class="display-case">
+
+            <div class="glass-reflection"></div>
+
+            <div class="artifact-wrap">
+
+              <img
+                src="assets/benin-bronze.webp"
+                alt="Ivory Queen Mother Pendant Mask associated with Iyoba Idia from the Kingdom of Benin"
+                class="hero-artifact-image"
+              >
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ==================================
+           BRUSHED BRASS MUSEUM PLAQUE
+      =================================== -->
+
+      <div class="hero-object-plaque">
+
+        <!-- ORIGIN -->
+
+        <p class="hero-plaque-artist">
+          KINGDOM OF BENIN
+        </p>
+
+        <!-- ARTWORK TITLE -->
+
+        <h2 class="hero-plaque-title">
+          Queen Mother Pendant Mask
+        </h2>
+
+        <!-- METAL DIVIDER -->
+
+        <div
+          class="hero-plaque-divider"
+          aria-hidden="true">
+        </div>
+
+        <!-- ARTWORK INFORMATION -->
+
+        <div class="hero-plaque-information">
+
+          <p>
+            Associated with Iyoba Idia
+          </p>
+
+          <p>
+            Early 16th century · Carved ivory
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ==================================
+       HERO BOTTOM / SCROLL INDICATOR
+  =================================== -->
+
+  <div class="container hero-bottom">
+
+    <span>
+      BENIN KINGDOM → WORLDWIDE COLLECTIONS
+    </span>
+
+    <span>
+      SCROLL TO EXPLORE ↓
+    </span>
+
+  </div>
+
+</section>
+
+
+
+
+    <!-- ====================================
+         CHAPTER 01 / THE ORIGIN
+         INTERACTIVE BEFORE AND AFTER
+    ===================================== -->
+
+    <section
+      class="story-section origin-exhibition"
+      id="story"
+      aria-labelledby="origin-title">
+
+
+      <div class="container origin-shell">
+
+
+        <!-- CHAPTER INTRO -->
+
+        <div class="origin-intro reveal">
+
+          <p class="eyebrow">
+            CHAPTER 01 / THE ORIGIN
+          </p>
+
+          <h2 id="origin-title">
+
+            One heritage.<br>
+
+            <em>Two contexts.</em>
+
+          </h2>
+
+          <p class="origin-lede">
+            Before they were museum objects,
+            these works held meaning within
+            the Kingdom of Benin.
+
+            Explore how their context changed.
+          </p>
+
+        </div>
+
+
+
+        <!-- ==================================
+             INTERACTIVE EXHIBITION
+        =================================== -->
+
+        <div
+          class="origin-experience reveal"
+          id="origin-experience">
+
+
+          <!-- BEFORE AND AFTER BUTTONS -->
+
+          <div
+            class="origin-controls"
+            role="group"
+            aria-label="Explore historical contexts">
+
+
+            <!-- BUTTON 01 / BEFORE -->
+
+            <button
+              class="origin-tab is-active"
+              type="button"
+              data-origin="benin"
+              aria-pressed="true">
+
+              <span class="origin-tab-number">
+                01 / BEFORE
+              </span>
+
+              <span class="origin-tab-title">
+                IN BENIN
+              </span>
+
+            </button>
+
+
+            <!-- BUTTON 02 / AFTER -->
+
+            <button
+              class="origin-tab"
+              type="button"
+              data-origin="museums"
+              aria-pressed="false">
+
+              <span class="origin-tab-number">
+                02 / AFTER
+              </span>
+
+              <span class="origin-tab-title">
+                IN MUSEUMS
+              </span>
+
+            </button>
+
+
+          </div>
+          <!-- END OF ORIGIN CONTROLS -->
+
+
+
+          <!-- ==================================
+               IMAGE AND INFORMATION STAGE
+          =================================== -->
+
+          <div
+            class="origin-stage"
+            aria-live="off">
+
+
+            <!-- IMAGE AREA -->
+
+            <div class="origin-image-area">
+
+
+              <!-- BEFORE IMAGE -->
+
+              <figure
+                class="origin-image-layer is-active"
+                data-origin-image="benin">
+
+                <img
+                  src="assets/beninbefore.jpg"
+                  alt="Historical photograph of the royal ancestral altar in Benin City, photographed in May 1891 by Cyril Punch"
+                  loading="lazy"
+                >
+
+              </figure>
+
+
+
+              <!-- AFTER IMAGE -->
+
+              <figure
+                class="origin-image-layer"
+                data-origin-image="museums"
+                aria-hidden="true">
+
+                <img
+                  src="assets/beninafter.JPG"
+                  alt="Benin objects displayed in a modern museum collection"
+                  loading="lazy"
+                >
+
+                <div
+                  class="origin-image-missing"
+                  hidden>
+
+                  To display the museum photograph,
+                  add <strong>beninafter.JPG</strong>
+                  to the assets folder.
+
+                </div>
+
+              </figure>
+
+
+
+              <!-- IMAGE LABEL -->
+
+              <div
+                class="origin-photo-label"
+                aria-hidden="true">
+
+                <span id="origin-image-label">
+                  1891 / BENIN CITY
+                </span>
+
+              </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 INFORMATION PANEL
+            =================================== -->
+
+            <div class="origin-info">
+
+
+              <!-- CONTEXT LABEL -->
+
+              <span
+                class="origin-context-index"
+                id="origin-context-index">
+
+                CONTEXT 01 / ROYAL HERITAGE
+
+              </span>
+
+
+
+              <!-- CONTEXT TITLE -->
+
+              <h3 id="origin-context-title">
+                A place of remembrance.
+              </h3>
+
+
+
+              <!-- CONTEXT DESCRIPTION -->
+
+              <p
+                class="origin-context-description"
+                id="origin-context-description">
+
+                At the royal ancestral altar,
+                brass heads and carved ivory tusks
+                were part of a living tradition
+                of commemoration and royal history.
+
+              </p>
+
+
+
+              <!-- PHOTO CAPTION -->
+
+              <div
+                class="origin-context-caption"
+                id="origin-context-caption">
+
+                Photograph: Cyril Punch, May 1891.
+                Royal altar, Benin City.
+
+              </div>
+
+
+
+              <!-- NEXT CONTEXT BUTTON -->
+
+              <button
+                type="button"
+                class="origin-next"
+                id="origin-next">
+
+                SEE THE MUSEUM CONTEXT
+
+                <span aria-hidden="true">↗</span>
+
+              </button>
+
+
+            </div>
+            <!-- END OF INFORMATION PANEL -->
+
+
+          </div>
+          <!-- END OF ORIGIN STAGE -->
+
+
+        </div>
+        <!-- END OF ORIGIN EXPERIENCE -->
+
+
+
+        <!-- ==================================
+             1897 HISTORICAL TRANSITION
+        =================================== -->
+
+        <div class="origin-transition reveal">
+
+          <div class="origin-transition-year">
+            1897
+          </div>
+
+          <div class="origin-transition-copy">
+
+            <span>
+              THE TURNING POINT
+            </span>
+
+            <p>
+              British forces invaded Benin City
+              and looted royal objects.
+
+              Many later entered private
+              collections and museums
+              around the world.
+            </p>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- HISTORICAL RESEARCH NOTE -->
+
+        <p class="origin-research-note">
+
+          These photographs illustrate two
+          different contexts, not the documented
+          movement of the same individual object.
+
+          The 1891 image is a historical record;
+          the museum image depicts a later display.
+
+        </p>
+
+
+      </div>
+      <!-- END OF CONTAINER -->
+
+    </section>
+    <!-- END OF CHAPTER 01 -->
+
+
+
+    <!-- ====================================
+         CHAPTER 02 / THE EVIDENCE
+    ===================================== -->
+
+    <section class="data-section">
+
+      <div class="container">
+
+
+        <p class="eyebrow dark-eyebrow">
+          CHAPTER 02 / THE EVIDENCE
+        </p>
+
+        <h2>
+          The archive tells<br>
+          <em>a global story.</em>
+        </h2>
+
+
+        <!-- STATISTICS GRID -->
+
+        <div class="stat-grid">
+
+
+          <!-- STAT 01 -->
+
+          <div class="stat-card reveal">
+
+            <p
+              class="stat-number"
+              data-count="136">
+
+              136
+
+            </p>
+
+            <h3>
+              Holding Institutions
+            </h3>
+
+            <p>
+              Institutions listed as holding
+              Benin objects in Digital Benin.
+            </p>
+
+          </div>
+
+
+
+          <!-- STAT 02 -->
+
+          <div class="stat-card reveal">
+
+            <p
+              class="stat-number"
+              data-count="21">
+
+              21
+
+            </p>
+
+            <h3>
+              Restituting Institutions
+            </h3>
+
+            <p>
+              Institutions associated with
+              restitution processes.
+            </p>
+
+          </div>
+
+
+
+          <!-- STAT 03 -->
+
+          <div class="stat-card reveal">
+
+            <p
+              class="stat-number"
+              data-count="58">
+
+              58
+
+            </p>
+
+            <h3>
+              Archival Institutions
+            </h3>
+
+            <p>
+              Institutions holding documentation
+              related to Benin heritage.
+            </p>
+
+          </div>
+
+
+        </div>
+
+
+        <p class="source-note">
+          Source: Digital Benin Institutions listing,
+          captured November 27, 2026.
+
+          Categories overlap and must not
+          be added together.
+        </p>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ====================================
+         CONTINUE EXPLORING
+    ===================================== -->
+
+    <section class="chapter-section">
+
+      <div class="container">
+
+        <p class="eyebrow">
+          CONTINUE EXPLORING
+        </p>
+
+        <h2>
+          Every object<br>
+          <em>has a story.</em>
+        </h2>
+
+
+        <!-- NEXT CHAPTER CARDS -->
+
+        <div class="chapter-grid">
+
+
+          <!-- TRACE -->
+
+          <a
+            href="trace.html"
+            class="chapter-card reveal">
+
+            <span class="chapter-number">
+              02 / TRACE
+            </span>
+
+            <div>
+
+              <h3>
+                One kingdom.<br>
+                A world of collections.
+              </h3>
+
+              <p>
+                Explore the global dispersal
+                of Benin objects and follow
+                three individual artifact journeys.
+              </p>
+
+            </div>
+
+            <span class="chapter-arrow">
+              EXPLORE THE JOURNEY ↗
+            </span>
+
+          </a>
+
+
+
+          <!-- REFLECT -->
+
+          <a
+            href="reflect.html"
+            class="chapter-card reveal">
+
+            <span class="chapter-number">
+              03 / RETURN
+            </span>
+
+            <div>
+
+              <h3>
+                Returned.<br>
+                But what does it mean?
+              </h3>
+
+              <p>
+                Understand the difference between
+                legal ownership, physical return,
+                and long-term museum loans.
+              </p>
+
+            </div>
+
+            <span class="chapter-arrow">
+              EXPLORE RESTITUTION ↗
+            </span>
+
+          </a>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- ======================================
+       FOOTER
+  ======================================= -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-layout">
+
+
+      <!-- FOOTER TITLE -->
+
+      <div>
+
+        <p class="eyebrow">
+          AN INTERACTIVE RESEARCH PROJECT
+        </p>
+
+        <h2>
+          Who owns the past?
+        </h2>
+
+      </div>
+
+
+
+      <!-- FOOTER LINKS -->
+
+      <div class="footer-links">
+
+        <a href="index.html">
+          Discover
+        </a>
+
+        <a href="trace.html">
+          Trace
+        </a>
+
+        <a href="reflect.html">
+          Return
+        </a>
+
+        <a
+          href="https://digitalbenin.org/"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Digital Benin ↗
+
+        </a>
+
+      </div>
+
+
+    </div>
+
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="container footer-bottom">
+
+      <span>
+        Independent educational project.
+      </span>
+
+      <span>
+        © <span data-year>2026</span>
+      </span>
+
+    </div>
+
+  </footer>
+
+
+</body>
+</html>
