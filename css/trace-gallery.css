@@ -1,0 +1,1011 @@
+/* TRACE / MUSEUM NOIR — deliberately last stylesheet to override legacy map & viz themes */
+.trace-page{--trace-max:1210px;color:#F1EAE0;background:#151413}
+.trace-page .container{width:min(90%,var(--trace-max))}
+.trace-page .skip,.trace-page .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.trace-page .skip:focus{position:fixed!important;width:auto!important;height:auto!important;clip:auto!important;top:15px;left:15px;z-index:9999;padding:12px 17px;background:#F1EAE0;color:#151413}
+.trace-page .site-header .header-inner{height:90px}
+.trace-page .brand{color:#F1EAE0;line-height:1.25}
+.trace-page .desktop-nav{gap:38px}
+.trace-page .desktop-nav a{font-size:11px}
+.trace-page .trace-hero{min-height:550px;padding:185px 0 88px;background:radial-gradient(ellipse at 72% 22%,rgba(117,82,53,.12),transparent 40%),#151413;border-bottom:1px solid #453A32}
+.trace-page .trace-hero h1{font:400 clamp(72px,8.5vw,136px)/.98 var(--serif);letter-spacing:-.055em;margin:24px 0 45px;color:#F1EAE0}
+.trace-page .trace-hero h1 em,.trace-page h2 em,.trace-page .trace-closing h2 em{color:#B79B74;font-style:italic}
+.trace-hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.trace-hero-bottom>p{max-width:470px;color:#c4b8ad;font-size:16px;line-height:1.75}
+.trace-jump{display:flex;gap:12px;flex-wrap:wrap}
+.trace-jump a{border-bottom:1px solid #6c5948;padding:11px 0;min-width:190px;font-size:10px;letter-spacing:.09em;font-weight:700;display:flex;justify-content:space-between;gap:12px;color:#F1EAE0}
+.trace-jump a span{color:#B79B74}
+.trace-jump a:hover{border-color:#B79B74}
+.trace-exhibition{padding:106px 0 100px;background:#151413}
+.trace-collections{border-bottom:1px solid #453A32}
+.trace-journeys{background:#191613}
+.trace-heading-row{display:flex;justify-content:space-between;align-items:end;gap:40px;margin:0 0 38px}
+.trace-heading-row h2{font:400 clamp(42px,5.6vw,78px)/1.13 var(--serif);letter-spacing:-.04em;margin-top:10px;color:#F1EAE0}
+.trace-side-caption{max-width:250px;font-size:13px;line-height:1.7;color:#b5a99d;padding-bottom:10px}
+/* unified map explorer — the map remains light enough to read, but all surrounding UI is noir */
+#benin-map-app{color:#F1EAE0}
+#benin-map-app .benin-view-switch{margin:0 0 16px;gap:10px}
+#benin-map-app .benin-switch-caption{color:#B79B74}
+#benin-map-app .benin-switch-hint{color:#a99d91}
+#benin-map-app .benin-view-switch button,#benin-map-app .benin-map-tabs button,#benin-map-app .benin-map-select,#benin-map-app .benin-map-search,#benin-map-app .benin-map-reset{background:#29231F;color:#F1EAE0;border:1px solid #514438;border-radius:0;font-family:var(--sans);font-size:11px;min-height:42px}
+#benin-map-app .benin-view-switch button[aria-pressed="true"],#benin-map-app .benin-map-tabs button.active{background:#B79B74;color:#151413;border-color:#B79B74}
+#benin-map-app .benin-map-controls{gap:9px;margin:0 0 16px}
+#benin-map-app .benin-map-tabs{gap:5px}
+#benin-map-app .benin-map-tabs button{letter-spacing:.04em;padding:10px 11px}
+#benin-map-app .benin-map-search{flex:1 1 190px}
+#benin-map-app .benin-map-select{flex:1 1 145px;max-width:190px}
+#benin-map-app .benin-map-reset{white-space:nowrap}
+#benin-map-app .benin-map-layout{background:#231e1a;border:1px solid #514438;grid-template-columns:minmax(0,1.68fr) minmax(285px,.85fr);min-height:550px}
+#benin-world-map{height:550px;background:#29231F}
+#benin-map-app .benin-map-panel{background:#29231F;border-left:1px solid #514438;height:550px;color:#F1EAE0}
+#benin-map-app .benin-panel-top{border-bottom:1px solid #514438;padding:24px}
+#benin-map-app .benin-panel-top h3{color:#F1EAE0}
+#benin-map-app .benin-panel-top p,#benin-map-app .benin-panel-stat span{color:#c0b5a9}
+#benin-map-app .benin-panel-kicker{color:#B79B74}
+#benin-map-app .benin-panel-stat b{color:#B79B74}
+#benin-map-app .benin-institution{padding:13px 22px;border-bottom:1px solid #453A32}
+#benin-map-app .benin-institution-name,#benin-map-app .benin-institution-focus{color:#F1EAE0}
+#benin-map-app .benin-institution-info{color:#c0b5a9}
+#benin-map-app .benin-institution-location,#benin-map-app .benin-clear-place{color:#B79B74}
+#benin-map-app .benin-location-warning{color:#e0b88b!important}
+#benin-map-app .benin-panel-foot{background:#241e1a;border-top:1px solid #514438;color:#c0b5a9}
+#benin-map-app .benin-panel-foot a{color:#d8b78a}
+#benin-map-app .benin-map-caption,#benin-map-app .benin-accuracy-legend{color:#b6a89a}
+#benin-map-app .benin-accuracy-legend{margin:10px 0 18px}
+#benin-map-app .benin-legend-city{background:#B79B74;border-color:#B79B74}
+#benin-map-app .benin-cluster-icon span{background:#29231F;color:#F1EAE0;border-color:#B79B74}
+#benin-map-app .benin-pin{background:#B79B74;color:#151413;border-color:#F1EAE0}
+#benin-map-app .benin-pin--estimated{background:#E3D7C5;border:2px dashed #B79B74}
+#benin-map-app .benin-tile-warning{background:#F1EAE0;color:#5b3a26}
+/* single collapsed comparison replaces full-length separate chart section */
+.trace-compare{margin-top:28px;border:1px solid #514438;background:#211b18}
+.trace-compare summary{list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 26px;cursor:pointer}
+.trace-compare summary::-webkit-details-marker{display:none}
+.trace-compare summary>span:first-child{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.trace-mini-num{color:#B79B74;font-size:10px;font-weight:700;letter-spacing:.15em}
+.trace-compare summary strong{font:400 24px var(--serif);color:#F1EAE0}
+.trace-summary-action{font-size:10px;font-weight:700;letter-spacing:.1em;color:#B79B74}
+.trace-compare[open] .trace-summary-action{font-size:0}
+.trace-compare[open] .trace-summary-action::after{content:'COLLAPSE −';font-size:10px}
+.trace-compare-inner{padding:0 26px 30px}
+.trace-compare-inner>p{font-size:13px;color:#c0b5a9;line-height:1.75}
+.trace-compare .benin-viz-control{margin:22px 0 16px;color:#F1EAE0}
+.trace-compare .benin-viz-control select{background:#29231F;color:#F1EAE0;border:1px solid #514438}
+.trace-compare .benin-chart{background:transparent;border:0;border-top:1px solid #514438;padding:26px 0;gap:16px}
+.trace-compare .benin-bar-meta{color:#F1EAE0}
+.trace-compare .benin-bar-meta b,.trace-compare .benin-bar-row small{color:#B79B74}
+.trace-compare .benin-bar-track{background:#3a3028}
+.trace-compare .benin-bar-fill{background:#B79B74}
+.trace-source{margin-top:22px!important;max-width:940px!important;font-size:11px;color:#a99d91;line-height:1.7}
+.trace-source a{color:#d3b389;text-decoration:underline;text-underline-offset:3px}
+/* artifact-first selection */
+.trace-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.trace-object{padding:0;border:1px solid #453A32;background:#29231F;color:#F1EAE0;text-align:left;cursor:pointer;min-width:0;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.trace-object:hover,.trace-object[aria-pressed="true"]{border-color:#B79B74}
+.trace-object[aria-pressed="true"]{box-shadow:inset 0 0 0 1px #B79B74}
+.trace-object-photo{display:block;aspect-ratio:4/5;background:#151413;overflow:hidden}
+.trace-object-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;transition:transform .4s}
+.trace-object:hover .trace-object-photo img{transform:scale(1.025)}
+.trace-object-meta{display:flex;flex-direction:column;gap:11px;flex:1;padding:24px 22px 20px}
+.trace-object-index{font-size:10px;color:#B79B74;letter-spacing:.14em;font-weight:700}
+.trace-object-meta strong{font:400 clamp(22px,2vw,30px)/1.28 var(--serif);color:#F1EAE0}
+.trace-object-cta{margin-top:auto;padding-top:18px;border-top:1px solid #514438;display:flex;align-items:center;justify-content:space-between;color:#B79B74;font-size:10px;font-weight:700;letter-spacing:.08em}
+/* one shared map / timeline for whichever object is selected */
+.trace-reveal{margin-top:28px;border:1px solid #514438;background:#211b18;padding:26px}
+.trace-reveal[hidden]{display:none!important}
+.trace-reveal-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:24px}
+.trace-reveal-head .eyebrow{margin-bottom:10px}
+.trace-reveal-head h3{font:400 clamp(26px,3.2vw,40px)/1.15 var(--serif);color:#F1EAE0}
+#trace-close-journey{border:1px solid #514438;color:#F1EAE0;background:transparent;padding:10px 14px;font-size:11px;font-weight:700;cursor:pointer}
+#trace-close-journey span{font-size:20px;vertical-align:middle;margin-left:6px;color:#B79B74}
+.trace-reveal .benin-journey-layout{margin:0;grid-template-columns:minmax(0,1.15fr) minmax(275px,.85fr);gap:12px}
+.trace-reveal .benin-provenance-map{height:460px;background:#29231F;border:1px solid #514438}
+.trace-reveal .benin-journey-list{height:460px;max-height:460px;background:#29231F;border:1px solid #514438;padding:10px 22px;color:#F1EAE0}
+.trace-reveal .benin-journey-item{border-bottom:1px solid #514438;cursor:pointer}
+.trace-reveal .benin-journey-item:hover,.trace-reveal .benin-journey-item.selected{background:#3a3028}
+.trace-reveal .benin-journey-item>span{color:#B79B74}
+.trace-reveal .benin-journey-item strong{color:#F1EAE0}
+.trace-reveal .benin-journey-item p{color:#c6b9ad}
+.trace-reveal .benin-journey-item small{color:#B79B74}
+.trace-reveal-foot{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:21px}
+.trace-reveal-foot p{max-width:710px;color:#b7aaa0;font-size:11px;line-height:1.8}
+.trace-reveal-foot a{color:#B79B74;white-space:nowrap;font-size:11px;text-decoration:underline;text-underline-offset:4px}
+.trace-closing{padding:115px 0 135px;border-top:1px solid #453A32;text-align:center;background:radial-gradient(ellipse at 50% 100%,#35271d,#151413 62%)}
+.trace-closing-inner{display:flex;align-items:center;flex-direction:column}
+.trace-closing h2{font:400 clamp(50px,7vw,92px)/1.06 var(--serif);letter-spacing:-.04em;margin:8px 0 25px;color:#F1EAE0}
+.trace-closing p:not(.eyebrow){max-width:480px;color:#c5b9ac;margin-bottom:28px}
+.trace-footer-small{font-size:12px;color:#aa9d8e;margin-top:15px}
+.trace-page .site-footer .footer-layout{padding:62px 0 38px}
+.trace-page .footer-links{display:flex;gap:26px}
+.trace-page .footer-bottom{padding:21px 0 28px}
+/* narrow viewports */
+@media(max-width:1000px){.trace-heading-row{align-items:start}.trace-hero-bottom{align-items:start}.trace-jump{flex-direction:column}.trace-page #benin-map-app .benin-map-layout{grid-template-columns:minmax(0,1fr)}.trace-page #benin-map-app .benin-map-panel{height:300px;border-left:0;border-top:1px solid #514438}.trace-page #benin-world-map{height:480px}.trace-journeys .benin-journey-layout{grid-template-columns:1fr}.trace-reveal .benin-journey-list{height:auto;max-height:340px}}
+@media(max-width:720px){.trace-page .trace-hero{padding:150px 0 65px;min-height:0}.trace-page .trace-hero h1{font-size:clamp(61px,13vw,85px)}.trace-hero-bottom,.trace-heading-row{display:block}.trace-jump{margin-top:28px;flex-direction:row}.trace-exhibition{padding:72px 0}.trace-heading-row h2{margin-bottom:20px}.trace-side-caption{max-width:100%}.trace-gallery-grid{grid-template-columns:1fr;gap:16px}.trace-object{display:grid;grid-template-columns:125px minmax(0,1fr)}.trace-object-photo{aspect-ratio:4/5}.trace-object-meta{padding:15px;gap:8px}.trace-object-meta strong{font-size:20px}.trace-object-cta{padding-top:10px}.trace-reveal{padding:15px}.trace-reveal-head{align-items:start}.trace-reveal-foot{display:block}.trace-reveal-foot a{display:inline-block;margin-top:14px}.trace-page #benin-world-map{height:370px}}
+@media(max-width:430px){.trace-jump{display:block}.trace-jump a{width:100%}.trace-object{grid-template-columns:105px minmax(0,1fr)}.trace-object-meta strong{font-size:18px}.trace-compare summary{padding:18px}.trace-compare-inner{padding:0 16px 25px}.trace-reveal .benin-journey-item{grid-template-columns:65px 1fr}}
+@media(prefers-reduced-motion:reduce){.trace-object,.trace-object-photo img{transition:none}}
+
+
+/* ==========================================
+   MUSEUM NOIR
+   MAP PANEL — VISUAL HIERARCHY UPDATE
+========================================== */
+
+/* 01. FILTER CONTROLS */
+
+#benin-map-app .benin-map-controls {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#benin-map-app .benin-map-search,
+#benin-map-app .benin-map-select,
+#benin-map-app .benin-map-reset,
+#benin-map-app .benin-map-tabs button:not(.active) {
+  background: #211D1A;
+  color: #F1EAE0;
+  border: 1px solid #4B4038;
+}
+
+#benin-map-app .benin-map-search::placeholder {
+  color: #AFA49A;
+}
+
+#benin-map-app .benin-map-search:focus,
+#benin-map-app .benin-map-select:focus {
+  border-color: #B79B74;
+}
+
+/* Active filter */
+
+#benin-map-app .benin-map-tabs button.active {
+  background: #B79B74;
+  color: #151413;
+  border-color: #B79B74;
+}
+
+
+/* 02. RIGHT INFORMATION PANEL */
+
+#benin-map-app .benin-map-panel {
+  background: #241F1C;
+  border-left: 1px solid #514438;
+  color: #F1EAE0;
+}
+
+
+/* 03. MAIN STATISTICS PANEL */
+
+#benin-map-app .benin-panel-top {
+  background: #3B2D24;
+  padding: 30px 28px;
+  border-bottom: 1px solid #665040;
+}
+
+#benin-map-app .benin-panel-kicker {
+  color: #CBAF87;
+  font-size: 11px;
+  letter-spacing: 0.17em;
+}
+
+#benin-map-app .benin-panel-top h3 {
+  color: #F1EAE0;
+  font-size: clamp(28px, 2.5vw, 36px);
+  line-height: 1.2;
+  margin: 14px 0;
+}
+
+#benin-map-app .benin-panel-top p {
+  color: #DDD0C3;
+}
+
+/* Main number */
+
+#benin-map-app .benin-panel-stat {
+  margin-top: 22px !important;
+  gap: 20px;
+}
+
+#benin-map-app .benin-panel-stat b {
+  color: #D8B783;
+  font-size: clamp(34px, 3vw, 44px);
+  line-height: 1;
+}
+
+#benin-map-app .benin-panel-stat span {
+  color: #DDD0C3;
+  line-height: 1.6;
+}
+
+
+/* 04. INSTITUTION LIST */
+
+#benin-map-app .benin-institution-list {
+  background: #241F1C;
+}
+
+#benin-map-app .benin-institution {
+  background: #241F1C;
+  border-bottom: 1px solid #403730;
+  padding: 17px 28px;
+  transition: background 0.2s ease;
+}
+
+#benin-map-app .benin-institution:hover {
+  background: #322922;
+}
+
+#benin-map-app .benin-institution-name,
+#benin-map-app .benin-institution-focus {
+  color: #F1EAE0;
+  font-weight: 600;
+}
+
+#benin-map-app .benin-institution-info {
+  color: #B9AEA2;
+}
+
+#benin-map-app .benin-institution-location {
+  color: #CBAF87;
+}
+
+
+/* 05. FOOTNOTE */
+
+#benin-map-app .benin-panel-foot {
+  background: #1D1A18;
+  color: #AFA49A;
+  border-top: 1px solid #403730;
+}
+
+#benin-map-app .benin-panel-foot a {
+  color: #D8B783;
+}
+
+
+/* 06. RESPONSIVE */
+
+@media (max-width: 900px) {
+  #benin-map-app .benin-map-panel {
+    border-left: none;
+    border-top: 1px solid #514438;
+  }
+}
+
+@media (max-width: 600px) {
+  #benin-map-app .benin-panel-top {
+    padding: 24px 20px;
+  }
+
+  #benin-map-app .benin-institution {
+    padding: 16px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #benin-map-app .benin-institution {
+    transition: none;
+  }
+}
+
+
+/* ==========================================
+   MUSEUM NOIR — KPI PANEL
+========================================== */
+
+/* Main summary panel */
+
+#benin-map-app .benin-panel-top {
+  background: #3B2D24;
+  padding: 30px 28px;
+  border-bottom: 1px solid #665040;
+}
+
+#benin-map-app .benin-panel-kicker {
+  color: #CBAF87;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+#benin-map-app .benin-panel-top h3 {
+  color: #F1EAE0;
+  font-size: clamp(26px, 2.4vw, 34px);
+  line-height: 1.2;
+  margin: 12px 0 26px;
+}
+
+/* Two-column KPI layout */
+
+#benin-map-app .benin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 12px;
+}
+
+#benin-map-app .benin-stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding-right: 12px;
+}
+
+#benin-map-app .benin-stat-accent {
+  border-left: 1px solid #665040;
+  padding-left: 20px;
+  padding-right: 0;
+}
+
+/* Large numbers */
+
+#benin-map-app .benin-stat-value {
+  display: block;
+  color: #F1EAE0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(31px, 2.8vw, 43px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+
+#benin-map-app .benin-stat-accent
+.benin-stat-value {
+  color: #D8B783;
+}
+
+/* Labels */
+
+#benin-map-app .benin-stat-label {
+  display: block;
+  margin-top: 9px;
+  color: #DDD0C3;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+/* Supporting note */
+
+#benin-map-app .benin-stat-note {
+  margin-top: 20px;
+  max-width: 320px;
+  color: #BFAE9E;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Institution directory */
+
+#benin-map-app .benin-map-panel {
+  background: #241F1C;
+}
+
+#benin-map-app .benin-institution-list,
+#benin-map-app .benin-institution {
+  background: #241F1C;
+}
+
+#benin-map-app .benin-institution:hover {
+  background: #322922;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  #benin-map-app .benin-panel-top {
+    padding: 24px 20px;
+  }
+
+  #benin-map-app .benin-stat-value {
+    font-size: clamp(28px, 7vw, 38px);
+  }
+
+  #benin-map-app .benin-stat-accent {
+    padding-left: 14px;
+  }
+}
+
+
+/* ==========================================
+   KPI PANEL — CENTER ALIGNMENT
+========================================== */
+
+#benin-map-app .benin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+}
+
+#benin-map-app .benin-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  padding: 0 12px;
+  text-align: center;
+}
+
+#benin-map-app .benin-stat-accent {
+  border-left: 1px solid #665040;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+#benin-map-app .benin-stat-value {
+  width: 100%;
+  text-align: center;
+  font-size: clamp(28px, 2.6vw, 40px);
+  line-height: 1.15;
+}
+
+#benin-map-app .benin-stat-label {
+  width: 100%;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Smaller screens */
+
+@media (max-width: 500px) {
+  #benin-map-app .benin-stat {
+    padding: 0 8px;
+  }
+
+  #benin-map-app .benin-stat-accent {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  #benin-map-app .benin-stat-value {
+    font-size: clamp(25px, 7vw, 34px);
+  }
+
+  #benin-map-app .benin-stat-label {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   MAP FILTER CLEANUP
+   Remove small color circles above filter labels
+========================================== */
+
+#benin-map-app .benin-map-tabs button::before,
+#benin-map-app .benin-view-switch button::before {
+  content: none !important;
+  display: none !important;
+}
+
+#benin-map-app .benin-map-tabs button,
+#benin-map-app .benin-view-switch button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  text-align: center;
+}
+
+/* ==========================================
+   RIGHT PANEL KPI ALIGNMENT
+   Make the main number block left aligned
+========================================== */
+
+#benin-map-app .benin-panel-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#benin-map-app .benin-panel-count {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 4px;
+  margin: 18px 0 10px;
+}
+
+#benin-map-app .benin-panel-count b {
+  margin: 0;
+  font: 400 54px/0.95 var(--serif);
+  color: #F1EAE0;
+}
+
+#benin-map-app .benin-panel-count span {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #c0b5a9;
+}
+
+/* existing object-record block also left aligned */
+#benin-map-app .benin-panel-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+  margin-top: 18px !important;
+}
+
+#benin-map-app .benin-panel-stat b {
+  font: 400 42px/1 var(--serif);
+  color: #B79B74;
+}
+
+#benin-map-app .benin-panel-stat span {
+  max-width: none;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #c0b5a9;
+}
+
+
+/* ==========================================
+   TRACE MAP / FINAL UI REFINEMENTS
+========================================== */
+
+/* 01. REMOVE SMALL FILTER COLOR DOTS */
+
+.trace-page #benin-map-app
+.benin-map-tabs button::before {
+  content: none !important;
+  display: none !important;
+}
+
+.trace-page #benin-map-app
+.benin-map-tabs button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  text-align: center;
+}
+
+
+/* Explanatory note under object count */
+
+.trace-page #benin-map-app
+.benin-panel-top .benin-stat-note {
+  margin: 12px 0 0;
+  padding: 0;
+
+  color: #AFA397;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+
+/* ==========================================
+   MAP RIGHT PANEL / CATEGORY KPI LAYOUT
+========================================== */
+
+/* ==========================================
+   01. HOLDING OBJECTS
+   Keep the original divided two-column layout
+========================================== */
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  width: 100%;
+  gap: 0;
+  margin: 20px 0 0;
+}
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 12px;
+  margin: 0;
+  text-align: center;
+}
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat + .benin-stat {
+  border-left: 1px solid #655346;
+}
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat-value {
+  width: auto;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 39px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #F1EAE0;
+  text-align: center;
+}
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat-label {
+  width: auto;
+  margin-top: 6px;
+  color: #C5B9AB;
+  font-size: 12px;
+  text-align: center;
+}
+
+.trace-page #benin-map-app[data-benin-category="holding"]
+.benin-stat-note {
+  margin: 13px 0 0;
+  color: #AFA397;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+
+/* ==========================================
+   02. RESTITUTION + ARCHIVAL
+   Single KPI aligned to the left
+========================================== */
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-panel-top .benin-stat-grid {
+  display: block;
+
+  width: 100%;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-panel-top .benin-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-align: left;
+}
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-panel-top .benin-stat-value {
+  display: block;
+
+  width: auto;
+  margin: 0;
+  padding: 0;
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1;
+
+  color: #F1EAE0;
+  text-align: left;
+}
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-panel-top .benin-stat-label {
+  display: block;
+
+  width: auto;
+  margin: 5px 0 0;
+  padding: 0;
+
+  color: #C5B9AB;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+
+/* ==========================================
+   03. REDUCE SPACE BELOW PANEL TITLE
+========================================== */
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-panel-top h3 {
+  margin-top: 12px;
+  margin-bottom: 0;
+  line-height: 1.2;
+}
+
+/* Remove inherited paragraph spacing */
+
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-stat-grid,
+.trace-page #benin-map-app:not([data-benin-category="holding"])
+.benin-stat {
+  row-gap: 0;
+}
+
+
+/* ==========================================
+   04. MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .trace-page #benin-map-app[data-benin-category="holding"]
+  .benin-stat-value {
+    font-size: 33px;
+  }
+
+  .trace-page #benin-map-app:not([data-benin-category="holding"])
+  .benin-stat-value {
+    font-size: 38px;
+  }
+}
+
+
+/* ==========================================
+   TRACE / PROFESSOR FEEDBACK
+   MAP VIEW TABS + DATA FILTER BUTTONS
+========================================== */
+
+
+/* ==========================================
+   MAP VIEW / FULL WIDTH UNDERLINE TABS
+========================================== */
+
+/* Two equal-width map view tabs */
+
+.trace-page #benin-map-app .benin-view-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  column-gap: 0;
+  row-gap: 0;
+
+  width: 100%;
+  margin: 0 0 24px;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+/* MAP VIEW heading */
+
+.trace-page #benin-map-app .benin-switch-caption {
+  grid-column: 1 / -1;
+  display: block;
+
+  margin: 0 0 12px;
+  padding: 0;
+
+  color: #B79B74;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+/* Both tabs */
+
+.trace-page #benin-map-app .benin-view-switch button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  top: 0;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 65px;
+  margin: 0;
+  padding: 14px 10px;
+
+  background: transparent !important;
+
+  border: none !important;
+  border-bottom: 1px solid #514438 !important;
+  border-radius: 0 !important;
+
+  color: #C5B9AB !important;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+
+  box-shadow: none !important;
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+/* Add BY before existing button labels */
+
+.trace-page #benin-map-app
+.benin-view-switch button::before {
+  content: "BY ";
+  display: inline;
+  margin-right: 4px;
+  color: inherit;
+}
+
+/* Selected tab */
+
+.trace-page #benin-map-app
+.benin-view-switch button.active,
+.trace-page #benin-map-app
+.benin-view-switch button[aria-pressed="true"] {
+  color: #F1EAE0 !important;
+  background: transparent !important;
+
+  border-bottom: 3px solid #B79B74 !important;
+  box-shadow: none !important;
+}
+
+/* Hover on inactive tab */
+
+.trace-page #benin-map-app
+.benin-view-switch button:not(.active):hover {
+  color: #F1EAE0 !important;
+  background: rgba(183, 155, 116, 0.06) !important;
+  border-bottom-color: #947958 !important;
+}
+
+/* Focus for keyboard navigation */
+
+.trace-page #benin-map-app
+.benin-view-switch button:focus-visible {
+  outline: 2px solid #B79B74;
+  outline-offset: -4px;
+}
+
+/* Explanatory note under the tabs */
+
+.trace-page #benin-map-app .benin-switch-hint {
+  grid-column: 1 / -1;
+  display: block;
+
+  width: 100%;
+  margin: 12px 0 0;
+  padding: 0;
+
+  color: #AFA397;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   RESPONSIVE MAP VIEW
+========================================== */
+
+@media (max-width: 600px) {
+
+  .trace-page #benin-map-app .benin-view-switch button {
+    min-height: 58px;
+    padding: 12px 5px;
+    font-size: 10px;
+    letter-spacing: 0.035em;
+  }
+
+  .trace-page #benin-map-app .benin-switch-caption {
+    font-size: 10px;
+  }
+}
+
+
+/* 02. DATA FILTER: SOLID RECTANGULAR BUTTONS */
+
+.trace-page #benin-map-app .benin-map-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin: 0 0 6px;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+/* Filter buttons remain large and clickable */
+
+.trace-page #benin-map-app
+.benin-map-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+
+  width: 100%;
+  min-height: 60px;
+  padding: 13px 10px;
+
+  background: #211D1A !important;
+  border: 1px solid #514438 !important;
+  border-radius: 0 !important;
+
+  color: #C5B9AB !important;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-align: center;
+
+  box-shadow: none !important;
+  cursor: pointer;
+}
+
+/* No colored dots */
+
+.trace-page #benin-map-app
+.benin-map-tabs button::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Selected filter */
+
+.trace-page #benin-map-app
+.benin-map-tabs button.active,
+.trace-page #benin-map-app
+.benin-map-tabs button[aria-pressed="true"] {
+  background: #47372B !important;
+  border-color: #B79B74 !important;
+  color: #F1EAE0 !important;
+
+  box-shadow: inset 0 0 0 1px #B79B74 !important;
+}
+
+/* Hover */
+
+.trace-page #benin-map-app
+.benin-map-tabs button:not(.active):hover {
+  background: #342A23 !important;
+  border-color: #8F785D !important;
+  color: #F1EAE0 !important;
+}
+
+
+/* 03. MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .trace-page #benin-map-app .benin-view-switch {
+    column-gap: 22px;
+  }
+
+  .trace-page #benin-map-app
+  .benin-view-switch button {
+    font-size: 11px;
+    min-height: 46px;
+  }
+
+  .trace-page #benin-map-app .benin-map-tabs {
+    gap: 6px;
+  }
+
+  .trace-page #benin-map-app
+  .benin-map-tabs button {
+    min-height: 60px;
+    padding: 10px 5px;
+    font-size: 10px;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+
+}
+

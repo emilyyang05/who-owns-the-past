@@ -1,0 +1,354 @@
+/* V2 map view toggle + location accuracy legend */
+.benin-view-switch{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.benin-switch-caption{color:#837456;font-weight:800;letter-spacing:.13em;font-size:10px;margin-right:5px}
+.benin-view-switch button{padding:9px 16px;border:1px solid #bfc1b5;color:#253129;background:#f7f4ec;font-size:11px;font-weight:800;letter-spacing:.06em;cursor:pointer}
+.benin-view-switch button[aria-pressed="true"]{background:#23342a;color:#eacfa0;border-color:#23342a}
+.benin-switch-hint{font-size:11px;color:#657167;margin-left:auto}
+.benin-accuracy-legend{display:flex;flex-wrap:wrap;gap:14px;color:#667166;font-size:10px;margin:10px 0 18px;line-height:1.6}
+.benin-accuracy-legend>span{display:flex;gap:6px;align-items:center}
+.benin-legend-city,.benin-legend-country{display:inline-block;width:11px;height:11px;border-radius:50%;border:1px solid #987245;background:#c5a06e}
+.benin-legend-country{border:2px dashed #ac8b60;background:transparent}
+.benin-pin-holder{background:transparent!important;border:0!important}
+.benin-pin{display:flex;width:29px;height:29px;align-items:center;justify-content:center;border-radius:50%;border:2px solid #fff7e5;background:var(--pin-color);box-shadow:0 1px 9px #1e2a2355;color:#17221d;font-size:11px;font-weight:800;cursor:pointer}
+.benin-pin:empty::after{content:'';width:5px;height:5px;background:#27352b;border-radius:50%}
+.benin-pin--estimated{background:#f0e5cf;border:2px dashed var(--pin-color);color:#25352a}
+.benin-cluster-icon{background:transparent!important;border:0!important}
+.benin-cluster-icon span{display:flex;align-items:center;justify-content:center;border-radius:50%;width:38px;height:38px;background:#24352d;color:#e8cb98;border:3px solid #e6d8b9;box-shadow:0 2px 12px #19291f55;font-size:13px;font-weight:800}
+.benin-institution-focus{display:block;color:#28322c;background:none;border:0;padding:0;font-family:inherit;font-size:13px;font-weight:650;line-height:1.35;text-align:left;cursor:pointer;text-decoration:none}
+.benin-institution-focus:hover{text-decoration:underline;text-decoration-color:#b6925d}
+.benin-institution-location{color:#916f49;font-size:10px;margin-top:5px}
+.benin-location-warning{font-size:11px;color:#a27741!important;font-weight:600}
+.benin-clear-place{padding:0;margin:7px 0;border:0;background:transparent;color:#947144;cursor:pointer;text-align:left;font-size:11px;text-decoration:underline}
+.benin-tile-warning{position:absolute;top:8px;left:50px;max-width:70%;z-index:550;background:#fff9ed;padding:9px;font-size:11px;color:#924c35;box-shadow:0 2px 6px #7777;pointer-events:none}
+#benin-map-app .leaflet-marker-icon:hover .benin-pin{transform:scale(1.12)}
+@media(max-width:900px){.benin-switch-hint{width:100%;margin-left:0}}
+
+/* Prevent toolbar overflow on smaller laptops */
+#benin-map-app{min-width:0;max-width:100%}
+#benin-map-app .benin-map-controls{flex-wrap:wrap}
+#benin-map-app .benin-map-tabs{flex-wrap:wrap}
+#benin-map-app .benin-map-search{min-width:0}
+#benin-map-app .benin-map-layout{min-width:0}
+#benin-world-map{min-width:0}
+
+
+/* ==========================================
+   TRACE WORLD MAP
+   CONTROL HIERARCHY REDESIGN
+========================================== */
+
+#benin-map-app {
+  --map-holding: #D8AB65;
+  --map-restitution: #7BAF9B;
+  --map-archival: #A99BC8;
+  --map-surface: #29231F;
+  --map-border: #514438;
+  --map-text: #F1EAE0;
+}
+
+/* ==========================================
+   01. PRIMARY CONTROL: MAP VIEW
+========================================== */
+
+#benin-map-app .benin-view-switch {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+
+  width: 100%;
+  margin: 0 0 24px;
+  padding: 18px;
+
+  background: #241E1A;
+  border: 1px solid #56473A;
+  border-radius: 4px;
+}
+
+/* Section heading */
+
+#benin-map-app .benin-switch-caption {
+  grid-column: 1 / -1;
+
+  display: block;
+  margin: 0 0 5px;
+
+  color: #B79B74;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+/* Two large map view buttons */
+
+#benin-map-app .benin-view-switch button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 72px;
+  padding: 15px 12px;
+
+  background: #29231F;
+  border: 1px solid #55473A;
+  border-radius: 3px;
+
+  color: #F1EAE0;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Active map view */
+
+#benin-map-app .benin-view-switch button.active,
+#benin-map-app .benin-view-switch button[aria-pressed="true"] {
+  background: #B79B74;
+  border-color: #B79B74;
+  color: #151413;
+}
+
+/* Hover */
+
+#benin-map-app .benin-view-switch button:not(.active):hover {
+  background: #382E27;
+  border-color: #B79B74;
+}
+
+/* Location accuracy note */
+
+#benin-map-app .benin-switch-hint {
+  grid-column: 1 / -1;
+
+  margin-top: 5px;
+
+  color: #AFA397;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* ==========================================
+   02. SECONDARY CONTROL: DATA FILTER
+========================================== */
+
+/* Keep the existing map controls intact */
+
+#benin-map-app .benin-map-controls {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Filter group */
+
+#benin-map-app .benin-map-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+
+  flex: 1 1 100%;
+  width: 100%;
+  margin: 0 0 6px;
+  padding: 0;
+
+  background: transparent;
+  border: 0;
+}
+
+/* Data filter buttons */
+
+#benin-map-app .benin-map-tabs button {
+  box-sizing: border-box;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  padding: 11px 8px;
+
+  background: #211D1A;
+  border: 1px solid #514438;
+  border-radius: 7px;
+
+  color: #C5B9AB;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.035em;
+  text-align: center;
+
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Colored indicator dots */
+
+#benin-map-app .benin-map-tabs button::before {
+  content: "";
+  display: block;
+
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: var(--filter-color);
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.17);
+}
+
+/* Individual filter colors */
+
+#benin-map-app [data-benin-mode="holding"] {
+  --filter-color: #D8AB65;
+}
+
+#benin-map-app [data-benin-mode="restituting"] {
+  --filter-color: #7BAF9B;
+}
+
+#benin-map-app [data-benin-mode="archival"] {
+  --filter-color: #A99BC8;
+}
+
+/* Active filter */
+
+#benin-map-app .benin-map-tabs button.active,
+#benin-map-app .benin-map-tabs button[aria-pressed="true"] {
+  background: #342C26;
+  border-color: var(--filter-color);
+  color: #F1EAE0;
+
+  box-shadow:
+    inset 0 0 0 1px var(--filter-color);
+}
+
+/* Hover */
+
+#benin-map-app .benin-map-tabs button:not(.active):hover {
+  background: #302923;
+  border-color: var(--filter-color);
+  color: #F1EAE0;
+}
+
+/* Keyboard accessibility */
+
+#benin-map-app .benin-view-switch button:focus-visible,
+#benin-map-app .benin-map-tabs button:focus-visible {
+  outline: 2px solid #F1EAE0;
+  outline-offset: 3px;
+}
+
+
+/* ==========================================
+   03. CATEGORY-COLORED MAP MARKERS
+========================================== */
+
+/* Existing map.js supplies --pin-color */
+
+#benin-map-app .benin-pin {
+  background: var(--pin-color, #D8AB65);
+  border: 2px solid rgba(255,255,255,0.9);
+
+  box-shadow:
+    0 2px 7px rgba(0,0,0,0.35),
+    0 0 0 3px rgba(0,0,0,0.08);
+}
+
+/* Category-based cluster bubbles */
+
+#benin-map-app[data-benin-category="holding"]
+.benin-cluster-icon {
+  background: #D8AB65;
+}
+
+#benin-map-app[data-benin-category="restituting"]
+.benin-cluster-icon {
+  background: #7BAF9B;
+}
+
+#benin-map-app[data-benin-category="archival"]
+.benin-cluster-icon {
+  background: #A99BC8;
+}
+
+#benin-map-app .benin-cluster-icon span {
+  color: #151413;
+  font-weight: 700;
+}
+
+
+/* ==========================================
+   04. RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  #benin-map-app .benin-view-switch button {
+    min-height: 66px;
+    font-size: 12px;
+  }
+
+  #benin-map-app .benin-map-tabs button {
+    min-height: 54px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  #benin-map-app .benin-view-switch {
+    padding: 12px;
+    gap: 6px;
+  }
+
+  #benin-map-app .benin-view-switch button {
+    min-height: 60px;
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  #benin-map-app .benin-map-tabs {
+    gap: 6px;
+  }
+
+  #benin-map-app .benin-map-tabs button {
+    min-height: 58px;
+    padding: 10px 5px;
+    font-size: 9px;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #benin-map-app .benin-switch-hint {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #benin-map-app .benin-view-switch button,
+  #benin-map-app .benin-map-tabs button {
+    transition: none;
+  }
+}
+
